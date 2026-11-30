@@ -1,0 +1,12 @@
+{
+  "api_key": "",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-chat",
+  "browser": "msedge",
+  "user_data_dir": "browser_profile",
+  "quiz_auto": false,
+  "discuss_enabled": false,
+  "discuss_skip_existing": true,
+  "speed": 10,
+  "poll_interval_sec": 0.5
+}
